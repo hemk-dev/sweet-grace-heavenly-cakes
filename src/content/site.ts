@@ -13,7 +13,7 @@ const img = (name: string, w: number, h: number, alt: string): Photo => ({
 export const site = {
   name: "Sweet Grace Heavenly Cakes",
   legalName: "Sweet Grace Heavenly Cakes LLC",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://sweet-grace-heavenly-cakes.vercel.app",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://sweet-grace-heavenly-cakes-mauve.vercel.app",
   description:
     "Dominican and Puerto Rican cakes, flan, tres leches, cupcakes and dessert tables, made to order at 100 Essex St in Lawrence, MA. Order on WhatsApp or call (978) 258-9418.",
   owner: "Danaris Mazara",
