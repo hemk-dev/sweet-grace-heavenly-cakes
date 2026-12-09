@@ -1,0 +1,14 @@
+# Sweet Grace Heavenly Cakes research (2026-12-09)
+FB: facebook.com/sweetgraceheavenlycakes (logged in via user's built-in browser). 9K followers. Page · Bakery. Sweet Grace Heavenly Cakes LLC.
+Intro: "Bizcochos Dominicanos, Bizcochos Puertorriqueño Cupcakes, Mesas de dulces, Flan, Quesitos, Tres leches, pudín de pan y Muchas otras cosas mas...."
+Address: 100 Essex St, Lawrence, MA 01840. Phone/WhatsApp (978) 258-9418. Second line on posts: 914-513-6684. Email sweetgracehc@gmail.com.
+Instagram @sweetgraceheavenlycakes; TikTok @sweetgracecakes. In-store pickup. Price range $$. 94% recommend (268 reviews). DoorDash ("¡Ahora en DoorDash!" post).
+Orders: "No tomamos pedidos por DM" — WhatsApp or call 978-258-9418 / 914-513-6684. "Estamos tomando órdenes de 10:00 AM a 7:00 PM". "Cakes ¡de $20 por encargo!"
+Grand opening at 100 Essex St: Thursday 4 December 2025, 2 PM (ribbon cutting with city officials, photos 1172430128202088 etc.). Sept 2025 "Pronto regresaremos a la Essex".
+Owner: Danaris Mazara (spelling from their own post; CBS says "Danerys"). Faith: Filipenses 4:13, Salmo 23, Filipenses 4:7.
+Their words (letter post): "Custom cakes, made with love, to celebrate your most important moments. Each creation is unique, baked with dedication and guided by our faith in Christ." "Made with purpose and excellence".
+CBS Boston Oct 2022: named after daughter Grace; started 2009 with $35 from her mother selling niece's flan recipe to coworkers; DR -> PR (age 5) -> Lawrence; 18 employees all from Lawrence; mentor who taught her cakes later worked there; "Never give up if you have an idea."
+Thanksgiving 2025 menu: Bizcocho 1/2lb $60, 1lb $85; Beso de Ángel 1/2lb $85, 1lb $130; Carrot cake 1/2 $60, 1lb $85; Flancocho (vainilla/chocolate/red velvet) $60; Cheesecake (cherry/dulce de leche/frutos rojos) $55; Flan (tradicional/pumpkin spice/coco) mediano $25 grande $50; Volteado de piña $50; Tres leches pequeño $25 / mediano $60 / grande $100; Sweet shots: 12 sweet mousse (chinola/fresa/dulce de leche) $50; 12 tres leches $50; 12 cupcakes (relleno max 2) $50; 12 mini tartas $40.
+Reviews (FB): Karina Fontanez "My cake was absolutely gorgeous and tasted wonderful."; Diana Nunez "Highly recommended! Great customer service. Definitely the best tres leches"; Violeta Herrera "Los mejores bizcochos de Lawrence, la mejor atención al cliente, me encanta todo lo que allí preparan..."; Alaina Fermin "Los mejores bizcocho de toda el area y las mejores atenciones"; Juliana Aquino "Good quality and good flavor"; Jay Ne Liin "Los mejores de Lawrence siempre complacen mis expectativas"; Edwin Asencio (bizcocho de media libra "muy buenísimo").
+Brand colours (logo): purple #6c4d90, berry ribbon #995587 / #d0688a, blush cake #fce4e4, pink #e4a5b7, white script.
+Not found: weekly opening days (only "10 AM to 7 PM" ordering hours), delivery details, allergen policy.
