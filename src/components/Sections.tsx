@@ -416,6 +416,7 @@ export function Footer() {
       <div className="mx-auto mt-10 flex max-w-[90rem] flex-wrap justify-between gap-4 border-t border-white/10 px-5 pt-6 text-xs text-white/55 sm:px-8">
         <p>© {site.legalName}. Photos by Sweet Grace Heavenly Cakes.</p>
         <p>Orders by WhatsApp or phone, {site.orderHours}.</p>
+        <p>Website by <a href="https://hemkamli.vercel.app/" target="_blank" rel="noopener" className="slink text-white/80">Hem Kamli</a></p>
       </div>
     </footer>
   );
